@@ -2,6 +2,9 @@
 
 A simple and attractive College Fest website developed using HTML and CSS. The project provides a webpage for showcasing college fest activities, including technical events, non-technical events, sports events, and fest day information.
 
+##Live demo
+https://mayureshmahale.github.io/college_fest/
+
 ## Features
 
 - Home page for the college fest.
